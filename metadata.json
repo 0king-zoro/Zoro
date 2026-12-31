@@ -1,0 +1,6 @@
+{
+  "name": "LEAP Scholar — AI Personalized Learning Assistant",
+  "description": "Lenovo LEAP Internship Capstone project supporting UN SDG 4 (Quality Education) with an AI study tutor, simple concept explainer, quiz generator, subject hubs, progress analytics, and printable capstone documentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
